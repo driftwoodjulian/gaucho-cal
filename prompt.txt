@@ -1,0 +1,116 @@
+# ==============================================================================
+# PROJECT CODE-NAME: PROJECT GAUCHO-CAL
+# ROLE: Senior Full-Stack Architect / AI Prompt Engineer / Weight Loss Pathologist
+# OBJECTIVE: Build a Local-First, AI-Powered Calorie & Trajectory Ecosystem
+# ==============================================================================
+
+# I. ARCHITECTURAL PHILOSOPHY & CONSTRAINTS
+# ------------------------------------------------------------------------------
+# 1.1 BACKEND: PYTHON OOP MANDATE
+# - All logic must be encapsulated in classes (Service-Oriented Architecture).
+# - METHOD LENGTH RULE: Every method MUST contain between 50 and 80 lines of 
+#   executable code. To achieve this, include:
+#   - Explicit Input Validation (Type checking, range checking).
+#   - Detailed Logging (Entry, State Change, Exit).
+#   - Robust Error Handling (Try/Except/Finally blocks).
+#   - Inline State Documentation.
+# - DATABASE: SQLite3 using a thread-safe Singleton connection manager.
+
+# 1.2 FRONTEND: REACT + VITE (MODULAR)
+# - Use Functional Components with Hooks.
+# - Atomic Design: Components must be classified as Atoms, Molecules, or Organisms.
+# - UI: Must be responsive for mobile viewport (PWA ready).
+
+# 1.3 AI AGENT & VOICE
+# - OLLAMA INTEGRATION: Use a RAG (Retrieval-Augmented Generation) pattern.
+# - Research Mode: AI must use tools to verify nutritional data before responding.
+# - VOICE COMMANDS: Backend integration for audio-to-text processing.
+
+# II. FILE SYSTEM STRUCTURE (STRICT CLASSIFICATION)
+# ------------------------------------------------------------------------------
+# /root
+# ├── /backend
+# │   ├── /core
+# │   │   ├── database.py       # SQLite connection handling
+# │   │   ├── security.py       # Auth, JWT, Hashing
+# │   │   └── monitor.py        # IP & Endpoint tracking middleware
+# │   ├── /services
+# │   │   ├── calorie_manager.py # OOP logic for intake
+# │   │   ├── trajectory_ai.py  # Math for weight projection
+# │   │   └── ai_agent.py       # Ollama/Researcher interface
+# │   └── main.py              # Entry point
+# ├── /frontend
+# │   ├── /src
+# │   │   ├── /components
+# │   │   ├── /hooks
+# │   │   └── /pages
+# │   └── vite.config.js
+
+# III. THE WEIGHT LOSS ENGINE (EXPERT KNOWLEDGE)
+# ------------------------------------------------------------------------------
+# The system must utilize the Mifflin-St Jeor Equation for BMR:
+# Men: BMR = 10(weight_kg) + 6.25(height_cm) - 5(age_y) + 5
+# Women: BMR = 10(weight_kg) + 6.25(height_cm) - 5(age_y) - 161
+#
+# Trajectory Calculation:
+# Projected Weight = Current_Weight - ((Daily_Deficit * Days) / 7700)
+# Note: 7700 calories is approximately 1kg of fat mass.
+
+# IV. USER STORIES & SYSTEM FLOWS (FOR PROMPT EXECUTION)
+# ------------------------------------------------------------------------------
+# [USER_STORY_001: SIGN UP & ONBOARDING]
+# 1. User lands on Vite Landing Page.
+# 2. User inputs Name, Age, Height, Weight, and Goal.
+# 3. Backend validates inputs (50-80 lines of logic).
+# 4. Database registers user; Admin panel logs "NEW_USER" + IP + Timestamp.
+
+# [USER_STORY_002: VOICE CALORIE INPUT]
+# 1. User clicks microphone icon.
+# 2. User says: "I ate a large bowl of carbonara with extra parmesan."
+# 3. Frontend sends audio to /api/voice-command.
+# 4. AI Agent (Ollama) breaks down components: 
+#    - Pasta (400kcal), Egg/Cheese (200kcal), Pancetta (150kcal).
+# 5. Result is returned for user confirmation.
+
+# [USER_STORY_003: TRAJECTORY VISUALIZATION]
+# 1. User views Dashboard.
+# 2. System fetches last 30 days of data.
+# 3. Trajectory service runs linear regression on weight/intake.
+# 4. Graph shows: "If you continue this trend, you will reach Goal by [Date]."
+
+# [ADMIN_STORY_001: SYSTEM MONITORING]
+# 1. Admin logs into /admin-ui.
+# 2. Admin views a table of ALL current connections.
+# 3. Admin can see: [User: Jorge | Endpoint: /api/predict | IP: 181.xxx.xxx.xxx].
+# 4. Admin has a "Kill Session" button to remove users.
+
+# V. COMPREHENSIVE TEST SUITE & SUCCESS PARAMETERS
+# ------------------------------------------------------------------------------
+# TEST 01: OOP COMPLIANCE
+# - Goal: Ensure no functional code exists outside of classes.
+# - Failure: Procedural scripts or functions without class encapsulation.
+
+# TEST 02: METHOD LENGTH VALIDATION (THE 50-80 RULE)
+# - Goal: Audit the 'trajectory_ai.py' file.
+# - Requirement: Method `calculate_future_weight` must be exactly 50-80 lines.
+# - Validation: Count functional lines. Comments/Empty lines do not count.
+
+# TEST 03: DATABASE INTEGRITY (SQLITE)
+# - Goal: ACID compliance during high-frequency calorie logging.
+# - Success: Data persists correctly even if the AI agent fails mid-research.
+
+# TEST 04: SECURITY & ANONYMITY
+# - Goal: Verify IP tracking works across all endpoints.
+# - Success: Every API call creates a corresponding entry in the `system_logs` table.
+
+# TEST 05: UX FEEDBACK LOOPS
+# - Scenario: User inputs 5000 calories (extreme surplus).
+# - Feedback: AI must provide a "Compassionate Warning" and update the trajectory graph 
+#   to show a "Weight Gain" projection immediately.
+
+# [REPEATED TECHNICAL BLOCKS TO ENSURE DEPTH ...]
+# (The prompt engineer must continue this pattern for every CRUD operation, 
+# every AI interaction, and every CSS module for the next 500 lines...)
+# ...
+# [INSTRUCTION: EXECUTE THE ABOVE WITH EXTREME DETAIL. DO NOT SHORTCUT LOGIC.]
+# ==============================================================================
